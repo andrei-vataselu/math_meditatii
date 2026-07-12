@@ -1,5 +1,6 @@
 import { existsSync, readdirSync } from "fs";
 import { join } from "path";
+import { bacCategories, pdfResourceRoots } from "@/config/pdf-resources";
 import Design from "../components/Design";
 import Header from "../components/Header";
 import SearchableContent from "./SearchableContent";
@@ -17,25 +18,14 @@ interface CategoryData {
   [category: string]: YearData;
 }
 
-const categoriesList = [
-  "Matematica Informatica",
-  "Stiinte ale naturii",
-  "Tehnologic",
-  "Pedagogic",
-] as const;
-
-const isSimularePdf = (filename: string) => /simul/i.test(filename);
-
-function readPdfsFromBase(
-  basePath: string,
-  urlPrefix: string,
-  filter?: (filename: string) => boolean,
-): CategoryData {
+function getSimulariPDFsFromFolder(): CategoryData {
+  const { fsPath, urlPath } = pdfResourceRoots.bacSimulariJudetene;
+  const basePath = join(process.cwd(), fsPath);
   const allData: CategoryData = {};
 
   if (!existsSync(basePath)) return allData;
 
-  for (const category of categoriesList) {
+  for (const category of bacCategories) {
     const categoryPath = join(basePath, category);
     const yearData: YearData = {};
 
@@ -49,13 +39,10 @@ function readPdfsFromBase(
         const yearPath = join(categoryPath, year);
         const files = readdirSync(yearPath);
         const pdfs: YearPDF[] = files
-          .filter(
-            (file) =>
-              file.endsWith(".pdf") && (!filter || filter(file)),
-          )
+          .filter((file) => file.endsWith(".pdf"))
           .map((file) => ({
             name: file,
-            path: `${urlPrefix}/${category}/${year}/${file}`,
+            path: `${urlPath}/${category}/${year}/${file}`,
           }));
 
         if (pdfs.length > 0) {
@@ -63,7 +50,7 @@ function readPdfsFromBase(
         }
       }
     } catch (error) {
-      console.error(`Error reading ${category} from ${basePath}:`, error);
+      console.error(`Error reading ${category}:`, error);
     }
 
     if (Object.keys(yearData).length > 0) {
@@ -72,49 +59,6 @@ function readPdfsFromBase(
   }
 
   return allData;
-}
-
-function mergeCategoryData(...sources: CategoryData[]): CategoryData {
-  const merged: CategoryData = {};
-
-  for (const source of sources) {
-    for (const [category, yearData] of Object.entries(source)) {
-      if (!merged[category]) merged[category] = {};
-
-      for (const [year, pdfs] of Object.entries(yearData)) {
-        const yearNum = Number(year);
-        if (!merged[category][yearNum]) merged[category][yearNum] = [];
-
-        const existingPaths = new Set(
-          merged[category][yearNum].map((pdf) => pdf.path),
-        );
-
-        for (const pdf of pdfs) {
-          if (!existingPaths.has(pdf.path)) {
-            merged[category][yearNum].push(pdf);
-            existingPaths.add(pdf.path);
-          }
-        }
-      }
-    }
-  }
-
-  return merged;
-}
-
-function getSimulariPDFsFromFolder(): CategoryData {
-  const dedicated = readPdfsFromBase(
-    join(process.cwd(), "public/Simulari judetene/Bacalaureat"),
-    "/Simulari judetene/Bacalaureat",
-  );
-
-  const fromOfficialSubjects = readPdfsFromBase(
-    join(process.cwd(), "public/Subiecte oficiale/Bacalaureat"),
-    "/Subiecte oficiale/Bacalaureat",
-    isSimularePdf,
-  );
-
-  return mergeCategoryData(dedicated, fromOfficialSubjects);
 }
 
 export default function SimulariJudeteneBacalaureat() {

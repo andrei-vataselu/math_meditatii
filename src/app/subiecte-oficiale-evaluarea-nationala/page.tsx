@@ -1,5 +1,6 @@
-import { readdirSync } from "fs";
+import { existsSync, readdirSync } from "fs";
 import { join } from "path";
+import { pdfResourceRoots } from "@/config/pdf-resources";
 import Design from "../components/Design";
 import Header from "../components/Header";
 import SearchableContent from "./SearchableContent";
@@ -13,13 +14,12 @@ interface YearData {
   [year: number]: YearPDF[];
 }
 
-// Server-side function to read PDFs
 function getPDFsFromFolder(): YearData {
-  const basePath = join(
-    process.cwd(),
-    "public/Subiecte oficiale/Evaluarea nationala"
-  );
+  const { fsPath, urlPath } = pdfResourceRoots.enSubiecteOficiale;
+  const basePath = join(process.cwd(), fsPath);
   const yearData: YearData = {};
+
+  if (!existsSync(basePath)) return yearData;
 
   try {
     const years = readdirSync(basePath);
@@ -34,7 +34,7 @@ function getPDFsFromFolder(): YearData {
         .filter((file) => file.endsWith(".pdf"))
         .map((file) => ({
           name: file,
-          path: `/Subiecte oficiale/Evaluarea nationala/${year}/${file}`,
+          path: `${urlPath}/${year}/${file}`,
         }));
 
       if (pdfs.length > 0) {

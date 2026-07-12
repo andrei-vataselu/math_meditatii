@@ -1,5 +1,6 @@
-import { readdirSync } from "fs";
+import { existsSync, readdirSync } from "fs";
 import { join } from "path";
+import { bacCategories, pdfResourceRoots } from "@/config/pdf-resources";
 import Design from "../components/Design";
 import Header from "../components/Header";
 import SearchableContent from "./SearchableContent";
@@ -17,19 +18,14 @@ interface CategoryData {
   [category: string]: YearData;
 }
 
-// Server-side function to read PDFs
 function getPDFsFromFolder(): CategoryData {
-  const basePath = join(process.cwd(), "public/Subiecte oficiale/Bacalaureat");
+  const { fsPath, urlPath } = pdfResourceRoots.bacSubiecteOficiale;
+  const basePath = join(process.cwd(), fsPath);
   const allData: CategoryData = {};
 
-  const categoriesList = [
-    "Matematica Informatica",
-    "Stiinte ale naturii",
-    "Tehnologic",
-    "Pedagogic",
-  ];
+  if (!existsSync(basePath)) return allData;
 
-  for (const category of categoriesList) {
+  for (const category of bacCategories) {
     const categoryPath = join(basePath, category);
     const yearData: YearData = {};
 
@@ -46,7 +42,7 @@ function getPDFsFromFolder(): CategoryData {
           .filter((file) => file.endsWith(".pdf"))
           .map((file) => ({
             name: file,
-            path: `/Subiecte oficiale/Bacalaureat/${category}/${year}/${file}`,
+            path: `${urlPath}/${category}/${year}/${file}`,
           }));
 
         if (pdfs.length > 0) {
