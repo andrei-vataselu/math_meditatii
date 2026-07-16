@@ -30,7 +30,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight"
         >
-          Meditații la matematică
+          Meditații la matematică{" "}
           <span className="block bg-gradient-to-r from-[#DB0073] to-[#FEBFD2] bg-clip-text text-transparent">
             Bac și EN cu Denisa Niță
           </span>
@@ -43,13 +43,10 @@ export default function Hero() {
           className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto"
         >
           <strong className="text-white">DS Math Center</strong> — meditații la
-          matematică pentru{" "}
-          <span className="text-white font-bold">Bacalaureat</span> și{" "}
-          <span className="text-white font-bold">Evaluarea Națională</span>, cu{" "}
-          <span className="text-white font-bold">Denisa Niță</span>. Pregătire pentru
-          clasele a VIII-a și a XII-a, online sau la Pitești: explicații clare,
-          plan adaptat profilului tău (Mate-Info, Științe, Tehnologic, Pedagogic)
-          și resurse gratuite pe site.
+          matematică Bac și EN cu Denisa Niță: pregătire pentru Bacalaureat și
+          Evaluarea Națională. Ședințe pentru clasele a VIII-a și a XII-a, online
+          sau la Pitești: explicații clare, plan adaptat profilului tău
+          (Mate-Info, Științe, Tehnologic, Pedagogic) și resurse gratuite pe site.
         </motion.p>
 
         <motion.div

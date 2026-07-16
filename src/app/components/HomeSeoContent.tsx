@@ -22,17 +22,12 @@ export default function HomeSeoContent() {
             Meditații la matematică pentru Bac și Evaluare Națională la {name}
           </h2>
           <p className="text-lg leading-relaxed text-justify">
-            <span className="text-white font-bold">Meditații la matematică Bac și EN</span>{" "}
-            cu <span className="text-white font-bold">Denisa Niță</span> la{" "}
-            <strong className="text-white">{name}</strong>: pregătire pentru{" "}
-            <span className="text-white font-bold">Evaluarea Națională</span> și
-            pentru proba de matematică de la{" "}
-            <span className="text-white font-bold">Bacalaureat</span>. Pregătim elevi de clasa a
-            VIII-a și a XII-a pentru ambele examene. Oferim{" "}
-            <span className="text-white font-bold">meditații la matematică</span>{" "}
-            online și ședințe fizice în Pitești, cu explicații structurate și materiale
-            aliniate cu programa școlară și cu tipurile de subiecte întâlnite la
-            examen.
+            Meditații la matematică Bac și EN cu Denisa Niță la {name}: pregătire
+            pentru Evaluarea Națională și pentru proba de matematică de la
+            Bacalaureat. Pregătim elevi de clasa a VIII-a și a XII-a pentru ambele
+            examene. Oferim meditații la matematică online și ședințe fizice în
+            Pitești, cu explicații structurate și materiale aliniate cu programa
+            școlară și cu tipurile de subiecte întâlnite la examen.
           </p>
         </div>
 
