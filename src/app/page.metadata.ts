@@ -1,9 +1,10 @@
 ﻿import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 
-const titleText = "Meditații matematică Bac, Pitești | DS Math Center";
+const titleText =
+  "Meditații Matematică Pitești și Online | Bacalaureat & Evaluare Națională";
 const description =
-  "Meditații matematică Bac și EN cu Denisa Niță, DS Math Center — Pitești sau online, plan personalizat, resurse gratuite. Consultație gratuită pe WhatsApp.";
+  "Pregătire la matematică pentru Bacalaureat și Evaluare Națională. Meditații în Pitești și online, lecții complete, culegeri, subiecte oficiale și resurse gratuite.";
 
 const metadata: Metadata = {
   title: { absolute: titleText },

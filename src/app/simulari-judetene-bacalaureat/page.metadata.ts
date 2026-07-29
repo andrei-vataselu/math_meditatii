@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 
+const titleText =
+  "Simulări Județene Bacalaureat Matematică | Subiecte PDF";
+const description =
+  "Colecție completă de simulări județene la matematică pentru Bacalaureat. Descarcă gratuit subiecte și bareme în format PDF.";
+
 const metadata: Metadata = {
-  title: "Simulări Județene Bacalaureat | DS Math Center – Matematică",
-  description:
-    "Simulări județene la matematică pentru Bacalaureat, organizate pe profiluri și ani, cu subiecte și bareme utile pentru pregătirea examenului.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "simulari judetene bac",
     "simulare bac matematica",
@@ -13,9 +17,8 @@ const metadata: Metadata = {
     "pregatire bac matematica",
   ],
   openGraph: {
-    title: "Simulări Județene Bacalaureat | DS Math Center – Matematică",
-    description:
-      "Simulări județene la matematică pentru Bacalaureat, organizate pe profiluri și ani, cu subiecte și bareme utile pentru pregătirea examenului.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/simulari-judetene-bacalaureat",
     siteName: "DS Math Center",
     images: [

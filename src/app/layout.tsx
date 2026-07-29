@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
   adjustFontFallback: true,
 });
 
-const layoutTitle = "DS Math Center | Matematică Bac și EN, Pitești";
+const layoutTitle = "Meditații Matematică Pitești și Online";
 const layoutDescription =
-  "Meditații la matematică pentru Bac și Evaluare Națională, online sau la Pitești. Explicații clare, plan personalizat, resurse gratuite pe site.";
+  "Platformă dedicată pregătirii la matematică pentru Bacalaureat și Evaluare Națională. Meditații online și în Pitești, materiale și exerciții complete.";
 
 export const metadata: Metadata = {
   title: {

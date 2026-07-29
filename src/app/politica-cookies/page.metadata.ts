@@ -1,18 +1,20 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Politica Cookie-urilor";
+const description =
+  "Informații despre utilizarea cookie-urilor și modul în care acestea contribuie la funcționarea și îmbunătățirea platformei.";
+
 const metadata: Metadata = {
-  title: "Politica privind utilizarea Cookie-urilor | DS Math Center",
-  description:
-    "Fără cookie-uri de tracking. Informare despre localStorage pentru preferința din banner, server logs și link-uri WhatsApp — DS MATH CENTER S.R.L.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "politica cookies",
     "cookie-uri site educatie",
     "setari cookies dsmath center",
   ],
   openGraph: {
-    title: "Politica privind utilizarea Cookie-urilor | DS Math Center",
-    description:
-      "Fără cookie-uri de tracking. Informare despre localStorage pentru preferința din banner, server logs și link-uri WhatsApp — DS MATH CENTER S.R.L.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/politica-cookies",
     siteName: "DS Math Center",
     images: [
@@ -36,4 +38,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-

@@ -1,18 +1,20 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Termeni și Condiții";
+const description =
+  "Consultă termenii și condițiile privind utilizarea platformei, înscrierea la meditații, comenzile de culegeri și utilizarea materialelor.";
+
 const metadata: Metadata = {
-  title: "Termeni și Condiții | DS Math Center",
-  description:
-    "Termeni DS MATH CENTER S.R.L. pentru matebac.com: servicii, plată, livrare digitală, retragere OUG 34/2014, proprietate intelectuală, litigii. 17.04.2026.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "termeni si conditii",
     "conditii utilizare site",
     "drepturi obligatii cursuri online",
   ],
   openGraph: {
-    title: "Termeni și Condiții | DS Math Center",
-    description:
-      "Termeni DS MATH CENTER S.R.L. pentru matebac.com: servicii, plată, livrare digitală, retragere OUG 34/2014, proprietate intelectuală, litigii. 17.04.2026.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/termeni-si-conditii",
     siteName: "DS Math Center",
     images: [
@@ -36,4 +38,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-

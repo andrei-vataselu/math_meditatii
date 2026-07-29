@@ -23,7 +23,7 @@ const plans = [
   },
   {
     name: 'Plan Meditații',
-    price: '350',
+    price: '400',
     period: 'lunar',
     features: [
       'Toate resursele premium',
@@ -35,7 +35,7 @@ const plans = [
     buttonText: 'Înscrie-te pe WhatsApp',
     popular: true,
     planType: 'pro',
-    whatsapp: 'https://wa.me/40731979588?text=Salut!%20Vreau%20s%C4%83%20m%C4%83%20%C3%AEnscriu%20la%20DS%20Math%20Center%20pentru%20planul%20de%20350%20RON.'
+    whatsapp: 'https://wa.me/40731979588?text=Salut!%20Vreau%20s%C4%83%20m%C4%83%20%C3%AEnscriu%20la%20DS%20Math%20Center%20pentru%20planul%20de%20400%20RON.'
   }
 ];
 

@@ -1,18 +1,20 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Politica de Confidențialitate";
+const description =
+  "Află cum sunt colectate, utilizate și protejate datele personale atunci când folosești platforma de meditații la matematică.";
+
 const metadata: Metadata = {
-  title: "Politica de Confidențialitate | DS Math Center",
-  description:
-    "GDPR: DS MATH CENTER S.R.L. — date colectate, temei legal, drepturi, durată, cookie-uri și localStorage pentru banner. Actualizare 17.04.2026.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "politica confidentialitate",
     "gdpr dsmath center",
     "date personale meditatii",
   ],
   openGraph: {
-    title: "Politica de Confidențialitate | DS Math Center",
-    description:
-      "GDPR: DS MATH CENTER S.R.L. — date colectate, temei legal, drepturi, durată, cookie-uri și localStorage pentru banner. Actualizare 17.04.2026.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/privacy",
     siteName: "DS Math Center",
     images: [
@@ -36,4 +38,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-

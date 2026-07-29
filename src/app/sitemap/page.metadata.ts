@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 
+const titleText =
+  "Hartă Site | Meditații Matematică, Bacalaureat și Evaluare Națională";
+const description =
+  "Explorează structura completă a site-ului cu pagini dedicate meditațiilor la matematică, Bacalaureatului, Evaluării Naționale și resurselor gratuite.";
+
 const metadata: Metadata = {
-  title: "Site Map | DSMath Center",
-  description:
-    "Harta site-ului DSMath Center cu toate paginile importante: informatii despre meditatii, planuri, subiecte oficiale, resurse si pagini legale.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "site map",
     "sitemap dsmath center",
@@ -11,9 +15,8 @@ const metadata: Metadata = {
     "pagini dsmath center",
   ],
   openGraph: {
-    title: "Site Map | DSMath Center",
-    description:
-      "Harta site-ului DSMath Center cu toate paginile importante: informatii despre meditatii, planuri, subiecte oficiale, resurse si pagini legale.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/sitemap",
     siteName: "DSMath Center",
     images: [

@@ -1,18 +1,21 @@
 ﻿import type { Metadata } from "next";
 
+const titleText =
+  "Recenzii Meditații Matematică | Bacalaureat și Evaluare Națională";
+const description =
+  "Citește părerile elevilor despre meditațiile la matematică pentru Bacalaureat și Evaluare Națională desfășurate online și în Pitești.";
+
 const metadata: Metadata = {
-  title: "Recenzii | DSMath Center - Pareri Elevi Meditatii",
-  description:
-    "Vezi recenzii si pareri reale de la elevii care au participat la meditatiile de matematica cu Denisa Nita, inclusiv elevi din Pitesti, pentru Bacalaureat.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "recenzii meditatii matematica",
     "pareri elevi bac matematica",
     "testimoniale dsmath center",
   ],
   openGraph: {
-    title: "Recenzii | DSMath Center - Pareri Elevi Meditatii",
-    description:
-      "Vezi recenzii si pareri reale de la elevii care au participat la meditatiile de matematica cu Denisa Nita, inclusiv elevi din Pitesti, pentru Bacalaureat.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/recenzii",
     siteName: "DSMath Center",
     images: [
@@ -36,5 +39,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-
-

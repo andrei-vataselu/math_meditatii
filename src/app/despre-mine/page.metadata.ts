@@ -1,9 +1,12 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Meditații Matematică Pitești | Denisa Niță";
+const description =
+  "Află cine sunt și cum te pot ajuta să obții rezultate la matematică. Meditații pentru Bacalaureat și Evaluare Națională în Pitești și online.";
+
 const metadata: Metadata = {
-  title: "Despre Mine | Denisa Nita - DSMath Center",
-  description:
-    "Afla cine este Denisa Nita, fondatoarea DSMath Center: experienta, educatie, rezultate si abordarea in pregatirea la matematica pentru Bacalaureat.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "denisa nita",
     "profesor matematica pitesti",
@@ -11,9 +14,8 @@ const metadata: Metadata = {
     "experienta meditatii matematica",
   ],
   openGraph: {
-    title: "Despre Mine | Denisa Nita - DSMath Center",
-    description:
-      "Afla cine este Denisa Nita, fondatoarea DSMath Center: experienta, educatie, rezultate si abordarea in pregatirea la matematica pentru Bacalaureat.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/despre-mine",
     siteName: "DSMath Center",
     images: [
@@ -37,4 +39,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 
+const titleText = "Subiecte Oficiale Evaluare Națională Matematică";
+const description =
+  "Subiecte oficiale și bareme pentru Evaluarea Națională la matematică. Pregătește-te eficient folosind toate sesiunile disponibile.";
+
 const metadata: Metadata = {
-  title:
-    "Subiecte Oficiale Evaluarea Națională | DSMath Center – Matematică",
-  description:
-    "Accesează subiecte oficiale la matematică pentru Evaluarea Națională, structurate pe ani, cu bareme și resurse utile pentru pregătirea examenului.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "subiecte evaluare nationala matematica",
     "barem evaluare nationala",
@@ -13,10 +15,8 @@ const metadata: Metadata = {
     "examen clasa a 8 a matematica",
   ],
   openGraph: {
-    title:
-      "Subiecte Oficiale Evaluarea Națională | DSMath Center – Matematică",
-    description:
-      "Accesează subiecte oficiale la matematică pentru Evaluarea Națională, structurate pe ani, cu bareme și resurse utile pentru pregătirea examenului.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/subiecte-oficiale-evaluarea-nationala",
     siteName: "DSMath Center",
     images: [

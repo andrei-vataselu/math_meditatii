@@ -1,9 +1,13 @@
 ﻿import type { Metadata } from "next";
 
+const titleText =
+  "Meditații Matematică pentru Bacalaureat și Evaluare Națională";
+const description =
+  "Descoperă modul de desfășurare al meditațiilor la matematică, atât online cât și în Pitești. Lecții structurate pentru Bacalaureat și Evaluare Națională.";
+
 const metadata: Metadata = {
-  title: "Despre Curs | DSMath Center - Meditatii Bacalaureat Matematica",
-  description:
-    "Afla detalii despre cursul intensiv de matematica pentru Bacalaureat oferit de Denisa Nita, cu pregatire online si optiune de intalniri in Pitesti: structura, beneficii, program si inscriere.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "despre meditatii matematica",
     "meditatii pitesti",
@@ -13,9 +17,8 @@ const metadata: Metadata = {
     "sedinte online matematica",
   ],
   openGraph: {
-    title: "Despre Curs | DSMath Center - Meditatii Bacalaureat Matematica",
-    description:
-      "Afla detalii despre cursul intensiv de matematica pentru Bacalaureat oferit de Denisa Nita, cu pregatire online si optiune de intalniri in Pitesti: structura, beneficii, program si inscriere.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/despre-meditatii",
     siteName: "DSMath Center",
     images: [

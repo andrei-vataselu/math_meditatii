@@ -18,7 +18,7 @@ export default function DespreMine() {
           <h2 className="text-2xl font-bold text-white mb-2">Nita Denisa Stefania</h2>
           <p className="text-gray-200 text-base sm:text-lg mb-4">
             Sunt Denisa, studentă în anul II la Universitatea Națională de Știință și Tehnologie Politehnica București, în cadrul Facultății de Științe, Educație Fizică și Informatică – Departamentul Matematică-Informatică.
-            De peste doi ani ofer meditații la Matematică și am ajutat aproximativ 50 de elevi să înțeleagă materia cu încredere și claritate. Majoritatea elevilor mei au obținut note între 7 și 10 la examenul de Bacalaureat.
+            De peste doi ani ofer meditații la Matematică și am ajutat aproximativ 100 de elevi să înțeleagă materia cu încredere și claritate. Majoritatea elevilor mei au obținut note între 7 și 10 la examenul de Bacalaureat.
             Cred cu tărie că matematica poate fi învățată de oricine, atunci când explicațiile sunt adaptate, iar susținerea este constantă.
 
           </p>

@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 
+const titleText = "Simulări Județene Evaluare Națională Matematică";
+const description =
+  "Simulări județene pentru Evaluarea Națională la matematică. Exersează pe subiecte reale și verifică rezolvările complete.";
+
 const metadata: Metadata = {
-  title: "Simulări Județene Evaluarea Națională | DS Math Center – Matematică",
-  description:
-    "Simulări județene la matematică pentru Evaluarea Națională, structurate pe ani, cu subiecte și bareme utile pentru pregătirea examenului.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "simulari judetene evaluare nationala",
     "simulare en matematica",
@@ -13,9 +16,8 @@ const metadata: Metadata = {
     "examen clasa a 8 a matematica",
   ],
   openGraph: {
-    title: "Simulări Județene Evaluarea Națională | DS Math Center – Matematică",
-    description:
-      "Simulări județene la matematică pentru Evaluarea Națională, structurate pe ani, cu subiecte și bareme utile pentru pregătirea examenului.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/simulari-judetene-evaluarea-nationala",
     siteName: "DS Math Center",
     images: [

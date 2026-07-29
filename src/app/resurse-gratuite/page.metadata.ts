@@ -1,9 +1,13 @@
 ﻿import type { Metadata } from "next";
 
+const titleText =
+  "Resurse Gratuite Matematică | Bacalaureat și Evaluare Națională";
+const description =
+  "Descarcă gratuit materiale de matematică pentru Bacalaureat și Evaluare Națională. Formule, exerciții, teste și subiecte oficiale.";
+
 const metadata: Metadata = {
-  title: "Resurse Gratuite | DSMath Center - Subiecte Bac Matematica",
-  description:
-    "Descarca sau vizualizeaza gratuit subiecte de Bacalaureat la matematica, materiale PDF si resurse utile pentru pregatirea examenului in Pitesti si la nivel national.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "resurse gratuite matematica",
     "subiecte bac pdf",
@@ -11,9 +15,8 @@ const metadata: Metadata = {
     "culegeri bac",
   ],
   openGraph: {
-    title: "Resurse Gratuite | DSMath Center - Subiecte Bac Matematica",
-    description:
-      "Descarca sau vizualizeaza gratuit subiecte de Bacalaureat la matematica, materiale PDF si resurse utile pentru pregatirea examenului in Pitesti si la nivel national.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/resurse-gratuite",
     siteName: "DSMath Center",
     images: [
@@ -37,5 +40,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-
-

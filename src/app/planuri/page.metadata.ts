@@ -1,9 +1,12 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Prețuri Meditații Matematică Pitești și Online";
+const description =
+  "Vezi prețurile pentru meditații la matematică în Pitești și online. Pregătire pentru Bacalaureat, Evaluare Națională și clasele V-XII.";
+
 const metadata: Metadata = {
-  title: "Preturi | DSMath Center - Meditatii Matematica Bacalaureat",
-  description:
-    "Alege planul potrivit pentru pregatirea la matematica in Pitesti si online: plan gratuit sau premium cu acces la resurse, sedinte si suport dedicat.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "pret meditatii matematica",
     "pret meditatii matematica pitesti",
@@ -13,9 +16,8 @@ const metadata: Metadata = {
     "resurse gratuite matematica",
   ],
   openGraph: {
-    title: "Preturi | DSMath Center - Meditatii Matematica Bacalaureat",
-    description:
-      "Alege planul potrivit pentru pregatirea la matematica in Pitesti si online: plan gratuit sau premium cu acces la resurse, sedinte si suport dedicat.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/planuri",
     siteName: "DSMath Center",
     images: [

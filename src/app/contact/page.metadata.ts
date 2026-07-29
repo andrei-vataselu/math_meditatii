@@ -1,9 +1,12 @@
 ﻿import type { Metadata } from "next";
 
+const titleText = "Contact Meditații Matematică Pitești și Online";
+const description =
+  "Contactează-ne pentru meditații la matematică în Pitești sau online. Înscrieri pentru Bacalaureat, Evaluare Națională și informații despre cursuri.";
+
 const metadata: Metadata = {
-  title: "Contact | DSMath Center - Meditatii Bacalaureat Matematica",
-  description:
-    "Ia legatura cu DSMath Center pentru meditatii la matematica pentru Evaluarea Nationala si Bacalaureat, cu prezenta in Pitesti. Contact rapid prin email, telefon, WhatsApp, Instagram si TikTok.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "contact meditatii matematica",
     "meditatii pitesti",
@@ -14,9 +17,8 @@ const metadata: Metadata = {
     "whatsapp meditatii bac",
   ],
   openGraph: {
-    title: "Contact | DSMath Center - Meditatii Bacalaureat Matematica",
-    description:
-      "Ia legatura cu DSMath Center pentru meditatii la matematica pentru Evaluarea Nationala si Bacalaureat, cu prezenta in Pitesti. Contact rapid prin email, telefon, WhatsApp, Instagram si TikTok.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/contact",
     siteName: "DSMath Center",
     images: [
@@ -40,4 +42,3 @@ const metadata: Metadata = {
 };
 
 export default metadata;
-

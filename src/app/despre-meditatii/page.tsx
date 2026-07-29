@@ -203,7 +203,7 @@ export default function CourseInfoPage() {
             <ul className="list-disc list-inside text-gray-200 mb-4">
               <li>
                 Experiență cu peste{" "}
-                <span className="font-semibold">50 de elevi</span> pregătiți cu
+                <span className="font-semibold">100 de elevi</span> pregătiți cu
                 succes pentru examene.
               </li>
               <li>

@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 
+const titleText =
+  "Subiecte Oficiale Bacalaureat Matematică | Toate Sesiunile";
+const description =
+  "Subiecte oficiale la matematică pentru Bacalaureat, bareme și arhivă completă. Exersează folosind modelele Ministerului Educației.";
+
 const metadata: Metadata = {
-  title: "Subiecte Oficiale Bacalaureat | DSMath Center – Matematică",
-  description:
-    "Accesează subiecte oficiale la matematică pentru Bacalaureat, organizate pe profiluri și ani, împreună cu bareme și materiale utile de recapitulare.",
+  title: { absolute: titleText },
+  description,
   keywords: [
     "subiecte bac matematica",
     "barem bac matematica",
@@ -12,9 +16,8 @@ const metadata: Metadata = {
     "pregatire bac matematica",
   ],
   openGraph: {
-    title: "Subiecte Oficiale Bacalaureat | DSMath Center – Matematică",
-    description:
-      "Accesează subiecte oficiale la matematică pentru Bacalaureat, organizate pe profiluri și ani, împreună cu bareme și materiale utile de recapitulare.",
+    title: titleText,
+    description,
     url: "https://www.matebac.com/subiecte-oficiale-bacalaureat",
     siteName: "DSMath Center",
     images: [
