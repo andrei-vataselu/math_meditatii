@@ -17,7 +17,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/resurse-gratuite",
+    url: "https://www.dsmathcenter.ro/resurse-gratuite",
     siteName: "DSMath Center",
     images: [
       {
@@ -31,7 +31,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/resurse-gratuite",
+    canonical: "https://www.dsmathcenter.ro/resurse-gratuite",
   },
   robots: {
     index: true,

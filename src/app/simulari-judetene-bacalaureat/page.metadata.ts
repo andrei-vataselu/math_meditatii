@@ -19,7 +19,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/simulari-judetene-bacalaureat",
+    url: "https://www.dsmathcenter.ro/simulari-judetene-bacalaureat",
     siteName: "DS Math Center",
     images: [
       {
@@ -33,7 +33,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/simulari-judetene-bacalaureat",
+    canonical: "https://www.dsmathcenter.ro/simulari-judetene-bacalaureat",
   },
   robots: {
     index: true,

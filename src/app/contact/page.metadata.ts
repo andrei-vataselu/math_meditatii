@@ -19,7 +19,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/contact",
+    url: "https://www.dsmathcenter.ro/contact",
     siteName: "DSMath Center",
     images: [
       {
@@ -33,7 +33,7 @@ const metadata: Metadata = {
     type: "website",
   },
   alternates: {
-    canonical: "https://www.matebac.com/contact",
+    canonical: "https://www.dsmathcenter.ro/contact",
   },
   robots: {
     index: true,

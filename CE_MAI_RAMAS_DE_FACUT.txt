@@ -1,4 +1,4 @@
-DS Math Center (matebac.com) — rezumat post-implementare
+DS Math Center (dsmathcenter.ro) — rezumat post-implementare
 ================================================================================
 Data orientativă: aprilie 2026
 
@@ -45,8 +45,8 @@ CE NU SE POATE REZOLVA DOAR DIN COD (îți revine ție / echipei)
 
 VERIFICARE DUPĂ DEPLOY
 ----------------------
-- https://www.matebac.com/sitemap.xml și https://www.matebac.com/robots.txt → 200
-  (matebac.com fără www trebuie să facă un singur 307 către www, ca în Vercel)
+- https://www.dsmathcenter.ro/sitemap.xml și https://www.dsmathcenter.ro/robots.txt → 200
+  (dsmathcenter.ro fără www trebuie să facă un singur 307 către www, ca în Vercel)
 - PageSpeed (mobil + desktop) pe URL-ul canonic
 - Un singur hop canonic: în Vercel → Project → Settings → Domains, alege
   domeniul principal și „Redirect” pentru celălalt (NU dubla cu redirect în

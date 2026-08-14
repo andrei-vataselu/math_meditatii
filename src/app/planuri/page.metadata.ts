@@ -18,7 +18,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/planuri",
+    url: "https://www.dsmathcenter.ro/planuri",
     siteName: "DSMath Center",
     images: [
       {
@@ -32,7 +32,7 @@ const metadata: Metadata = {
     type: "website",
   },
   alternates: {
-    canonical: "https://www.matebac.com/planuri",
+    canonical: "https://www.dsmathcenter.ro/planuri",
   },
   robots: {
     index: true,

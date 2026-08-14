@@ -17,7 +17,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/subiecte-oficiale-evaluarea-nationala",
+    url: "https://www.dsmathcenter.ro/subiecte-oficiale-evaluarea-nationala",
     siteName: "DSMath Center",
     images: [
       {
@@ -31,7 +31,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/subiecte-oficiale-evaluarea-nationala",
+    canonical: "https://www.dsmathcenter.ro/subiecte-oficiale-evaluarea-nationala",
   },
   robots: {
     index: true,

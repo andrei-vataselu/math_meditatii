@@ -17,7 +17,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/sitemap",
+    url: "https://www.dsmathcenter.ro/sitemap",
     siteName: "DSMath Center",
     images: [
       {
@@ -31,7 +31,7 @@ const metadata: Metadata = {
     type: "website",
   },
   alternates: {
-    canonical: "https://www.matebac.com/sitemap",
+    canonical: "https://www.dsmathcenter.ro/sitemap",
   },
   robots: {
     index: true,

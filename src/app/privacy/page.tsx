@@ -50,7 +50,7 @@ function PrivacyContent() {
                 <strong>DS MATH CENTER S.R.L.</strong> (denumită în continuare
                 „Operatorul”, „Noi” sau „DS Math Center”) colectează, utilizează,
                 dezvăluie și protejează informațiile dumneavoastră personale atunci
-                când interacționați cu site-ul <strong>www.matebac.com</strong> și
+                când interacționați cu site-ul <strong>www.dsmathcenter.ro</strong> și
                 cu serviciile noastre educaționale.
               </p>
               <p>Datele de identificare ale Operatorului sunt:</p>
@@ -220,7 +220,7 @@ function PrivacyContent() {
 
               <h2>8. Utilizarea Cookie-urilor și a stocării locale în browser</h2>
               <p>
-                Platforma <strong>www.matebac.com</strong> este concepută pentru
+                Platforma <strong>www.dsmathcenter.ro</strong> este concepută pentru
                 a respecta intimitatea vizitatorilor.{" "}
                 <strong>Nu utilizăm cookie-uri de urmărire (tracking), marketing
                 sau analiză</strong> (ex.: Google Analytics, Meta Pixel).
@@ -266,7 +266,7 @@ function PrivacyContent() {
               </ul>
 
               <p className="text-sm text-gray-400 border-t border-white/10 pt-6 mt-8">
-                Prin continuarea navigării pe site-ul www.matebac.com și/sau prin
+                Prin continuarea navigării pe site-ul www.dsmathcenter.ro și/sau prin
                 achiziționarea serviciilor noastre, confirmați că ați citit,
                 înțeles și sunteți de acord cu această Politică de Confidențialitate.
               </p>

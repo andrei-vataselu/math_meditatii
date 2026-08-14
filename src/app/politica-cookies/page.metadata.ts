@@ -15,7 +15,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/politica-cookies",
+    url: "https://www.dsmathcenter.ro/politica-cookies",
     siteName: "DS Math Center",
     images: [
       {
@@ -29,7 +29,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/politica-cookies",
+    canonical: "https://www.dsmathcenter.ro/politica-cookies",
   },
   robots: {
     index: true,

@@ -2,7 +2,7 @@
 
 export const siteConfig = {
   name: "DS Math Center",
-  url: "https://www.matebac.com",
+  url: "https://www.dsmathcenter.ro",
   phoneE164: "+40731979588",
   phoneDisplay: "0731 979 588",
   email: "denisanita08@gmail.com",

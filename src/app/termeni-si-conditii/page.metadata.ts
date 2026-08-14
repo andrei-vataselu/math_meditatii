@@ -15,7 +15,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/termeni-si-conditii",
+    url: "https://www.dsmathcenter.ro/termeni-si-conditii",
     siteName: "DS Math Center",
     images: [
       {
@@ -29,7 +29,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/termeni-si-conditii",
+    canonical: "https://www.dsmathcenter.ro/termeni-si-conditii",
   },
   robots: {
     index: true,

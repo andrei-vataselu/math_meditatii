@@ -19,7 +19,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/despre-meditatii",
+    url: "https://www.dsmathcenter.ro/despre-meditatii",
     siteName: "DSMath Center",
     images: [
       {
@@ -33,7 +33,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/despre-meditatii",
+    canonical: "https://www.dsmathcenter.ro/despre-meditatii",
   },
   robots: {
     index: true,

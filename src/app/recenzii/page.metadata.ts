@@ -16,7 +16,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/recenzii",
+    url: "https://www.dsmathcenter.ro/recenzii",
     siteName: "DSMath Center",
     images: [
       {
@@ -30,7 +30,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/recenzii",
+    canonical: "https://www.dsmathcenter.ro/recenzii",
   },
   robots: {
     index: true,

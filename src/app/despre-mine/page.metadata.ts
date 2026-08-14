@@ -16,7 +16,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/despre-mine",
+    url: "https://www.dsmathcenter.ro/despre-mine",
     siteName: "DSMath Center",
     images: [
       {
@@ -30,7 +30,7 @@ const metadata: Metadata = {
     type: "profile",
   },
   alternates: {
-    canonical: "https://www.matebac.com/despre-mine",
+    canonical: "https://www.dsmathcenter.ro/despre-mine",
   },
   robots: {
     index: true,

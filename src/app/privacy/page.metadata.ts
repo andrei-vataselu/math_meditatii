@@ -15,7 +15,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/privacy",
+    url: "https://www.dsmathcenter.ro/privacy",
     siteName: "DS Math Center",
     images: [
       {
@@ -29,7 +29,7 @@ const metadata: Metadata = {
     type: "article",
   },
   alternates: {
-    canonical: "https://www.matebac.com/privacy",
+    canonical: "https://www.dsmathcenter.ro/privacy",
   },
   robots: {
     index: true,

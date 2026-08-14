@@ -21,7 +21,7 @@ const metadata: Metadata = {
   openGraph: {
     title: titleText,
     description,
-    url: "https://www.matebac.com/",
+    url: "https://www.dsmathcenter.ro/",
     siteName: "DS Math Center",
     images: [
       {

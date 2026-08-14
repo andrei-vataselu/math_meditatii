@@ -46,7 +46,7 @@ function TOSContent() {
             <article className="prose prose-invert prose-lg max-w-none text-gray-300 [&_h2]:text-white [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:mt-10 [&_h2]:mb-4 [&_strong]:text-white [&_a]:text-[#FEBFD2] [&_a]:underline [&_a]:underline-offset-2">
               <p className="text-gray-200">
                 Prezentul document stabilește regulile și condițiile de utilizare a
-                site-ului <strong>www.matebac.com</strong> și condițiile de
+                site-ului <strong>www.dsmathcenter.ro</strong> și condițiile de
                 achiziționare a serviciilor educaționale și produselor digitale
                 oferite de <strong>DS MATH CENTER S.R.L.</strong> Documentele{" "}
                 <Link href="/privacy">Politica de Confidențialitate</Link> și{" "}
@@ -261,7 +261,7 @@ function TOSContent() {
               </ul>
 
               <p className="text-sm text-gray-400 border-t border-white/10 pt-6 mt-8">
-                Prin utilizarea site-ului www.matebac.com și/sau achiziționarea
+                Prin utilizarea site-ului www.dsmathcenter.ro și/sau achiziționarea
                 serviciilor, confirmați că ați luat la cunoștință acești Termeni și
                 Condiții, Politica de Confidențialitate și Politica privind
                 utilizarea Cookie-urilor.

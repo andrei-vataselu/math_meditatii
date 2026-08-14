@@ -48,7 +48,7 @@ function CookiesContent() {
                 Transparența și respectarea intimității utilizatorilor noștri
                 reprezintă o prioritate pentru{" "}
                 <strong>DS MATH CENTER S.R.L.</strong> Prin urmare, am conceput
-                platforma <strong>www.matebac.com</strong> astfel încât să
+                platforma <strong>www.dsmathcenter.ro</strong> astfel încât să
                 colecteze o cantitate minimă de date.
               </p>
               <p>
@@ -71,7 +71,7 @@ function CookiesContent() {
               <h2>2. Abordarea noastră: fără cookie-uri de urmărire</h2>
               <p>
                 Spre deosebire de multe site-uri web,{" "}
-                <strong>www.matebac.com</strong> nu plasează{" "}
+                <strong>www.dsmathcenter.ro</strong> nu plasează{" "}
                 <strong>cookie-uri HTTP</strong> în browser pentru analiză,
                 marketing, publicitate sau profilare. Vă informăm că:
               </p>
@@ -115,7 +115,7 @@ function CookiesContent() {
                 </li>
                 <li>
                   poate fi ștearsă oricând din setările browserului (ștergere
-                  date pentru site / date stocate local pentru matebac.com).
+                  date pentru site / date stocate local pentru dsmathcenter.ro).
                 </li>
               </ul>
               <p className="text-sm text-gray-400">
@@ -198,7 +198,7 @@ function CookiesContent() {
               </ul>
 
               <p className="text-sm text-gray-400 border-t border-white/10 pt-6 mt-8">
-                Prin continuarea utilizării site-ului www.matebac.com, confirmați
+                Prin continuarea utilizării site-ului www.dsmathcenter.ro, confirmați
                 că ați luat la cunoștință prevederile acestei Politici privind
                 utilizarea Cookie-urilor.
               </p>
